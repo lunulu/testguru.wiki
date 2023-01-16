@@ -1,3 +1,3 @@
 Welcome to the testguru wiki!
 
-[ER-diagram](https://github.com/lunulu/test-guru/wiki/ER-diagram)
+[ER-diagram](https://github.com/lunulu/testguru/wiki/ER-diagram)
